@@ -6,7 +6,7 @@ repo_name: Marceltov/creem-grafana-bridge
 edit_uri: edit/main/docs/
 copyright: Copyright &copy; 2026 Marcel Bruckner. Licensed under <a href="https://github.com/Marceltov/creem-grafana-bridge/blob/main/LICENSE">MIT</a>
 
-# Planning notes are kept in the repository, not on the site.
+# Planning notes are local-only.
 exclude_docs: |
   superpowers/
 
@@ -20,6 +20,7 @@ nav:
       - HTTP API: api.md
   - Internals:
       - How the numbers are made: numbers.md
+      - "ADR 0001: A small stateless bridge": adr/0001-a-small-stateless-bridge.md
   - Project:
       - Contributing: contributing.md
 
